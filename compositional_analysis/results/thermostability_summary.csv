@@ -1,0 +1,8 @@
+Polymerase,Temp_Class,VILA_Hydrophobic_pct,KRED_Charged_pct,FYW_Aromatic_pct,P_Rigid_pct,G_Flex_pct,C_Sensitive_pct,K_pct,R_pct,Arg_Lys_ratio
+Ecoli_PolA,Mesophile,33.94,25.32,6.79,5.39,6.14,0.22,6.36,4.85,0.43
+Ecoli_PolB,Mesophile,27.84,24.78,10.73,6.00,7.28,0.89,3.83,8.05,0.68
+Taq,Thermophile,34.74,30.53,7.69,5.77,6.37,0.00,4.93,9.38,0.66
+Tth,Thermophile,35.13,28.90,7.43,5.88,6.47,0.12,5.16,8.51,0.62
+KOD1,Hyperthermophile,28.77,33.42,11.48,4.13,6.58,0.65,9.81,7.10,0.42
+Pfu,Hyperthermophile,30.19,32.65,10.84,4.65,6.45,0.52,10.58,5.81,0.35
+

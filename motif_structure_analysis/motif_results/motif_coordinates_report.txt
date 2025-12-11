@@ -1,0 +1,180 @@
+================================================================================
+DNA POLYMERASE CONSERVED MOTIF ANALYSIS REPORT
+================================================================================
+
+FAMILY B DNA POLYMERASES
+----------------------------------------
+
+Sequence: NP_414602.1
+Length: 783 aa
+
+Motifs found:
+  ExoI:
+    Match: IDIET
+    Sequence coords: 155-159
+    Alignment coords: 168-172
+    Window (±5aa): LKWVSIDIETTRFGE
+  ExoII: NOT FOUND
+  ExoIII:
+    Match: YGDTDS
+    Sequence coords: 543-548
+    Alignment coords: 1485-1490
+    Window (±5aa): GYDVIYGDTDSTFVWL
+  MotifA:
+    Match: DYKSLY
+    Sequence coords: 419-424
+    Alignment coords: 454-819
+    Window (±5aa): SVLVLDYKSLYPSIIR
+  MotifB:
+    Match: KIIMNAFY
+    Sequence coords: 493-500
+    Alignment coords: 897-1441
+    Window (±5aa): LSQALKIIMNAFYGVLGT
+  MotifC:
+    Match: YGDTDST
+    Sequence coords: 543-549
+    Alignment coords: 1485-1491
+    Window (±5aa): GYDVIYGDTDSTFVWLK
+
+----------------------------------------
+
+Sequence: WP_011248956.1
+Length: 775 aa
+
+Motifs found:
+  ExoI:
+    Match: FDIET
+    Sequence coords: 140-144
+    Alignment coords: 168-172
+    Window (±5aa): LKMLAFDIETLYHEG
+  ExoII:
+    Match: YNGDNFD
+    Sequence coords: 209-215
+    Alignment coords: 242-248
+    Window (±5aa): DVLITYNGDNFDFAYLK
+  ExoIII: NOT FOUND
+  MotifA: NOT FOUND
+  MotifB:
+    Match: KKENGEF
+    Sequence coords: 20-26
+    Alignment coords: 26-32
+    Window (±5aa): VIRIFKKENGEFKIEYD
+  MotifC:
+    Match: YSDTDG
+    Sequence coords: 539-544
+    Alignment coords: 589-594
+    Window (±5aa): GFKVIYSDTDGFFATI
+
+----------------------------------------
+
+Sequence: WP_011011325.1
+Length: 775 aa
+
+Motifs found:
+  ExoI:
+    Match: FDIET
+    Sequence coords: 140-144
+    Alignment coords: 168-172
+    Window (±5aa): LKILAFDIETLYHEG
+  ExoII:
+    Match: YNGDSFD
+    Sequence coords: 209-215
+    Alignment coords: 242-248
+    Window (±5aa): DIIVTYNGDSFDFPYLA
+  ExoIII: NOT FOUND
+  MotifA: NOT FOUND
+  MotifB:
+    Match: KLLANSFY
+    Sequence coords: 488-495
+    Alignment coords: 897-1441
+    Window (±5aa): RQKAIKLLANSFYGYYGY
+  MotifC:
+    Match: LYIDTDG
+    Sequence coords: 538-544
+    Alignment coords: 1484-1490
+    Window (±5aa): FGFKVLYIDTDGLYATI
+
+----------------------------------------
+
+
+FAMILY A DNA POLYMERASES
+----------------------------------------
+
+Sequence: NP_418300.1
+Length: 928 aa
+
+Motifs found:
+  MotifA:
+    Match: DYLDAPD
+    Sequence coords: 388-394
+    Alignment coords: 393-399
+    Window (±5aa): IPVAHDYLDAPDQISRE
+  MotifB: NOT FOUND
+  MotifC: NOT FOUND
+  Exo_3_5: NOT FOUND
+
+----------------------------------------
+
+Sequence: WP_157628163.1
+Length: 832 aa
+
+Motifs found:
+  MotifA: NOT FOUND
+  MotifB:
+    Match: KTLEEGRRRG
+    Sequence coords: 709-718
+    Alignment coords: 810-819
+    Window (±5aa): RAWIEKTLEEGRRRGYVETL
+  MotifC: NOT FOUND
+  Exo_3_5:
+    Match: DDLKLSWDLAKVRTD
+    Sequence coords: 237-251
+    Alignment coords: 246-260
+    Window (±5aa): ILAHMDDLKLSWDLAKVRTDLPLEV
+
+----------------------------------------
+
+Sequence: WP_011173132.1
+Length: 834 aa
+
+Motifs found:
+  MotifA: NOT FOUND
+  MotifB:
+    Match: KTLEEGRKRG
+    Sequence coords: 711-720
+    Alignment coords: 810-819
+    Window (±5aa): RAWIEKTLEEGRKRGYVETL
+  MotifC: NOT FOUND
+  Exo_3_5:
+    Match: DGRVHRAEDPLAGLGD
+    Sequence coords: 331-346
+    Alignment coords: 381-400
+    Window (±5aa): LAACRDGRVHRAEDPLAGLGDLEEVR
+
+----------------------------------------
+
+
+================================================================================
+THERMOPHILE vs MESOPHILE COMPARISON
+================================================================================
+
+Family A:
+  - E. coli (mesophile): Has 3'-5' exonuclease proofreading domain
+  - Taq/Tth (thermophiles): Lack 3'-5' exonuclease (no proofreading)
+
+Family B:
+  - All have ExoI (xDIET) motif - conserved across all
+  - ExoII pattern differs: Archaeal YNGDxFD vs Bacterial pattern
+  - ExoIII (YGDTDS) found in E. coli polB only
+  - KOD1 contains 896 aa intein (excluded from analysis)
+  - Catalytic MotifC (DTD core) conserved in all:
+      - E. coli polB: YGDTDS at pos 543
+      - KOD1: YSDTDG at pos 539 (mature sequence)
+      - Pfu: LYIDTDG at pos 538
+
+Key Observations:
+  1. ExoI (DxE catalytic dyad) is universal across Family B
+  2. The catalytic DTD core (MotifC) is conserved but with
+     sequence variation (YG vs YS vs LY prefix)
+  3. Archaeal sequences have distinct ExoII pattern (YNGDxFD)
+  4. MotifA (DxxSLY) pattern differs between bacterial/archaeal

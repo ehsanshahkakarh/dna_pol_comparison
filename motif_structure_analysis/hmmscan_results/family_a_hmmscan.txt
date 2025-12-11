@@ -1,0 +1,511 @@
+# hmmscan :: search sequence(s) against a profile database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query sequence file:             ../DNA_POL/combined_seqs/family_a_polymerase.faa
+# target HMM database:             Pfam-A.hmm
+# per-dom hits tabular output:     family_a_domains.out
+# multithread parallelization:     8 workers
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       NP_418300.1  [L=928]
+Description: DNA polymerase I [Escherichia coli str. K-12 substr. MG1655]
+Scores for complete sequence (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Model          Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------       -----------
+   6.8e-163  542.1   0.0     9e-163  541.7   0.0    1.2  1  DNA_pol_A       DNA polymerase family A
+    4.8e-56  189.1   0.0    8.5e-56  188.3   0.0    1.4  1  5_3_exonuc_N    5'-3' exonuclease, N-terminal resolvase-like 
+    3.6e-46  157.2   0.1    7.3e-46  156.2   0.1    1.6  1  DNA_pol_A_exo1  3'-5' exonuclease
+    3.3e-31  107.9   0.0      1e-30  106.3   0.0    1.9  1  5_3_exonuc      5'-3' exonuclease, C-terminal SAM fold
+  ------ inclusion threshold ------
+      0.013   15.5   0.2      0.043   13.8   0.2    1.9  1  HHH             Helix-hairpin-helix motif
+      0.068   13.9   0.0       0.27   11.9   0.0    2.0  1  HHH_5           Helix-hairpin-helix domain
+       0.12   12.6   0.8        7.7    6.8   0.0    2.9  2  OSR1_C          Oxidative-stress-responsive kinase 1 C-termin
+       0.18   11.7   0.0        0.4   10.6   0.0    1.6  1  Prok-E2_E       Prokaryotic E2 family E
+
+
+Domain annotation for each model (and alignments):
+>> DNA_pol_A  DNA polymerase family A
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  541.7   0.0  3.7e-166    9e-163       3     376 ..     551     925 ..     549     926 .. 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 541.7 bits;  conditional E-value: 3.7e-166
+                  HHHHHHHHHHHHHHHHHHHHHHHSS.C-STTTCCCCHHHHTCCCCS.TSSBSTTS.BTTTCCHHHHHTST-CHHHHHHHHHHHHHHHHHTTTTGGGCC CS
+    DNA_pol_A   3 eleelseeleeelkeleeeiyelag.efnlnSpkqlaevLfeklklpekkktktg.ystdeevLeklkkehplvklileyrelsklkstyvdallkli 98 
+                   l++ seel+ +l+ele++++e+ag efnl+S+kql+++Lfek ++++ kkt  g +st+eevLe+l+ ++pl+k+ileyr l+klksty+d+l+ +i
+  NP_418300.1 551 VLHNHSEELTLRLAELEKKAHEIAGeEFNLSSTKQLQTILFEKQGIKPLKKTPGGaPSTSEEVLEELALDYPLPKVILEYRGLAKLKSTYTDKLPLMI 648
+                  678999*******************77*************************9899***********88***************************** PP
+
+                  BTTTSEE--EEESSSSSSSS-EEESS-GGGS-TTSCCHHHHHHTBCG-TTCCEEEEEEETTHHHHHHHHHCT-HHHHHHHHTTH-HHHHHHHHHCTS- CS
+    DNA_pol_A  99 nektgrihtsfnqtvtatGrlsssePNLqnipirteegreiRkafvaeeggvvllsaDysqiELRilAhlsgdekLieafkegeDihsatasevfgvp 196
+                  n+ktgr+hts++q+vtatGrlss++PNLqnip+r+eegr+iR+af+a+e ++v++saDysqiELRi+Ahls+d+ L+ af+eg+Dih+ata+evfg+p
+  NP_418300.1 649 NPKTGRVHTSYHQAVTATGRLSSTDPNLQNIPVRNEEGRRIRQAFIAPE-DYVIVSADYSQIELRIMAHLSRDKGLLTAFAEGKDIHRATAAEVFGLP 745
+                  ************************************************9.688********************************************* PP
+
+                  GGGHHHHHHHHHHHHHHHHHTT--HHHHHHHHTSSHHHHHHHHHHHHHHSHHHHHHHHHHHHHCCCESCCEETTCSEEEECTTT-CCHCCCHHHHHHH CS
+    DNA_pol_A 197 veevtkeqRrqaKainfgiiYGmsakgLaeqlgisekeAkeliekyferypgvkeyleetveeakekgyvetllgrrrylpeiksknkalraqaeraA 294
+                  +e+vt+eqRr+aKainfg+iYGmsa+gLa+ql+i +keA+++++ yferypgv ey+e+t ++ake+gyvetl grr ylp+iks+n a+ra+aeraA
+  NP_418300.1 746 LETVTSEQRRSAKAINFGLIYGMSAFGLARQLNIPRKEAQKYMDLYFERYPGVLEYMERTRAQAKEQGYVETLDGRRLYLPDIKSSNGARRAAAERAA 843
+                  ************************************************************************************************** PP
+
+                  HHHHHHHHHHHHHHHHHHHHHHHHHHTT-SEEEEEEETTEEEEEEECCCHHHHHHHHHHHHHHHHHSSS--EEEEEEESSCC CS
+    DNA_pol_A 295 vNapiQGsAaDiiklamiridealkeeklkarlllqvHDELvfevpeeeveevaelvkeamekaaalsVplkvevkvGknwg 376
+                  +Nap+QG+AaDiik+ami +d++l++e+ + r+++qvHDELvfev++++v++va+ +++ me+ ++l+Vpl vev++G+nw+
+  NP_418300.1 844 INAPMQGTAADIIKRAMIAVDAWLQAEQPRVRMIMQVHDELVFEVHKDDVDAVAKQIHQLMENCTRLDVPLLVEVGSGENWD 925
+                  *********************************************************************************7 PP
+
+>> 5_3_exonuc_N  5'-3' exonuclease, N-terminal resolvase-like domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  188.3   0.0   3.5e-59   8.5e-56       2     159 .]       9     170 ..       8     170 .. 0.96
+
+  Alignments for each domain:
+  == domain 1  score: 188.3 bits;  conditional E-value: 3.5e-59
+                   EEEEEHHHHHHHHHTTS.TTB-TTS-B-HHHHHHHHHHHHHHHHT--SEEEEE-----.------------------GGGTTHHHHHHHHHHHTT-- CS
+  5_3_exonuc_N   2 llLvDgsslifRayyal.plttsdgeptnavygflnmllklleeekpthlavvfDakkktfRhelypeYKanReetpeelkeqlplikevlealgik 97 
+                   l+LvDgss+++Ray+a+ plt+s gept+a+yg+lnml +l+ ++kpth+avvfDak+ktfR+el+++YK++R+++p++l++q++ ++++++a+g++
+   NP_418300.1   9 LILVDGSSYLYRAYHAFpPLTNSAGEPTGAMYGVLNMLRSLIMQYKPTHAAVVFDAKGKTFRDELFEHYKSHRPPMPDDLRAQIEPLHAMVKAMGLP 105
+                   89**************967************************************9999************************************** PP
+
+                   EE--TTS-HHHHHHHHHHHHHHTT..EEEE-SSTTTTTT-BTTEEEE-.-.--EE-HHHHHHCCS CS
+  5_3_exonuc_N  98 vlevegyEADDvigtlakraeeeg..vvivsgDkDllQlvedrvrvld.vkeelldeeevaekyg 159
+                   +l v+g+EADDvigtla++ae++g  v i +gDkD++Qlv++++++++ +++++l++eev++kyg
+   NP_418300.1 106 LLAVSGVEADDVIGTLAREAEKAGrpVLISTGDKDMAQLVTPNITLINtMTNTILGPEEVVNKYG 170
+                   *******************9975557**********************766889*********98 PP
+
+>> DNA_pol_A_exo1  3'-5' exonuclease
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  156.2   0.1     3e-49   7.3e-46       1     176 []     330     517 ..     330     517 .. 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 156.2 bits;  conditional E-value: 3e-49
+                     EEEEHSHHHHHHHHHHHTTSSEEEEEEEEE-SSSTTSSEEEEEEEEECSSEEEEEECTTTTTT-.......HGHHHHHHHT-TTSEEEESSHHHH CS
+  DNA_pol_A_exo1   1 yeivtdeeeleelieelknakvvavDtEttsldlisatlvlaliqlgekeeayiidpleledav.......alealkrlledenitkvghnakfD 88 
+                     y+++ dee+l+++i +l++a+v+a+DtEt+sld isa+lv+ +++++ + +ayi++ +++ da+       ale+lk+llede+  kvg+n+k D
+     NP_418300.1 330 YVTILDEETLKAWIAKLEKAPVFAFDTETDSLDNISANLVGLSFAIEPGVAAYIPVAHDYLDAPdqisrerALELLKPLLEDEKALKVGQNLKYD 424
+                     7899******************************************************************************************* PP
+
+                     HHHHHHHHTS--SSE.EEHHHHHHHTTHSTT.SSHHHHHHHHHSB---GHCCTTSSTTT....SSS-HHHHHHHHHHHHHTHHHHHHHHHHHHH CS
+  DNA_pol_A_exo1  89 levlardfgielenl.fdtmlaaavldyers.hsLasLaekylgdveldkeeqiakwqk....arplleeqllYAaeDadvllrlfkkLtkele 176
+                     + +la+ +giel+++ fdtml +++l+   + h+++sLae++l++ ++++ee+++k+++    +++ lee+ +YAaeDadv+l+l+ k+++ l+
+     NP_418300.1 425 RGILAN-YGIELRGIaFDTMLESYILNSVAGrHDMDSLAERWLKHKTITFEEIAGKGKNqltfNQIALEEAGRYAAEDADVTLQLHLKMWPDLQ 517
+                     ******.*******84677*******998888************99********************************************9985 PP
+
+>> 5_3_exonuc  5'-3' exonuclease, C-terminal SAM fold
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  106.3   0.0   4.2e-34     1e-30       1      95 [.     171     271 ..     171     273 .. 0.95
+
+  Alignments for each domain:
+  == domain 1  score: 106.3 bits;  conditional E-value: 4.2e-34
+   5_3_exonuc   1 vtPeqvidlkaLvGDssDnipGvpgiGektAakLlkeygsleeilenldelke......kklkekLeenkeqarlskkLatiktdvpleleledlklk 92 
+                  v+Pe +id++aL+GDssDnipGvpg+GektA++Ll+  g l++++++ +++++      k++ +kLe+nke a+ls++Latiktdv+lel++e+l+++
+  NP_418300.1 171 VPPELIIDFLALMGDSSDNIPGVPGVGEKTAQALLQGLGGLDTLYAEPEKIAGlsfrgaKTMAAKLEQNKEVAYLSYQLATIKTDVELELTCEQLEVQ 268
+                  79********************************************99998887777778899**********************************9 PP
+
+   5_3_exonuc  93 epd 95 
+                  +p 
+  NP_418300.1 269 QPA 271
+                  986 PP
+
+>> HHH  Helix-hairpin-helix motif
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   13.8   0.2   1.8e-05     0.043      16      28 ..     193     205 ..     190     207 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 13.8 bits;  conditional E-value: 1.8e-05
+                  STTSSHHHHHHHH CS
+          HHH  16 lPGVGpktAeaIl 28 
+                  +PGVG+ktA+a+l
+  NP_418300.1 193 VPGVGEKTAQALL 205
+                  9**********98 PP
+
+>> HHH_5  Helix-hairpin-helix domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   11.9   0.0   0.00011      0.27       6      55 ..     192     208 ..     177     232 .. 0.67
+
+  Alignments for each domain:
+  == domain 1  score: 11.9 bits;  conditional E-value: 0.00011
+                  SSTT--HHHHHHHHHTT--SSTGCTTS-TTTCCSSTTS-HHHHHHHHHHH CS
+        HHH_5   6 sisGiGpktAlallsaGiksledlasadvdeLakipGiGkktAeriilel 55 
+                  +++G+G+ktA all +                                 l
+  NP_418300.1 192 GVPGVGEKTAQALLQG---------------------------------L 208
+                  4666666666666655.................................3 PP
+
+>> OSR1_C  Oxidative-stress-responsive kinase 1 C-terminal domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    6.8   0.0    0.0032       7.7      24      45 ..     352     373 ..     344     381 .. 0.88
+   2 ?    3.0   0.2     0.048   1.2e+02      46      61 ..     888     903 ..     879     905 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 6.8 bits;  conditional E-value: 0.0032
+       OSR1_C  24 FeFdlgkDtaeevAqElvkagl 45 
+                  F Fd ++D+ ++++  lv+  +
+  NP_418300.1 352 FAFDTETDSLDNISANLVGLSF 373
+                  9*****************9887 PP
+
+  == domain 2  score: 3.0 bits;  conditional E-value: 0.048
+       OSR1_C  46 vdeeDvkvVAknlrkl 61 
+                  v+++Dv +VAk++ +l
+  NP_418300.1 888 VHKDDVDAVAKQIHQL 903
+                  6788999999998876 PP
+
+>> Prok-E2_E  Prokaryotic E2 family E
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   10.6   0.0   0.00016       0.4       6      51 ..     463     509 ..     458     519 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 10.6 bits;  conditional E-value: 0.00016
+    Prok-E2_E   6 ekyLkerglkyeevedgskkglllkefdlpe.gkynvaevdvlilip 51 
+                  e++Lk++ +++ee+  ++k+ l ++++ l e g+y ++ +dv + + 
+  NP_418300.1 463 ERWLKHKTITFEEIAGKGKNQLTFNQIALEEaGRYAAEDADVTLQLH 509
+                  689**************************86489********99875 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query sequence(s):                         1  (928 residues searched)
+Target model(s):                       19632  (3329936 nodes)
+Passed MSV filter:                       558  (0.028423); expected 392.6 (0.02)
+Passed bias filter:                      490  (0.0249593); expected 392.6 (0.02)
+Passed Vit filter:                        52  (0.00264874); expected 19.6 (0.001)
+Passed Fwd filter:                         8  (0.000407498); expected 0.2 (1e-05)
+Initial search space (Z):              19632  [actual number of targets]
+Domain search space  (domZ):               8  [number of targets reported over threshold]
+# CPU time: 0.21u 0.24s 00:00:00.44 Elapsed: 00:00:00.52
+# Mc/sec: 5908.21
+//
+Query:       WP_157628163.1  [L=832]
+Description: DNA polymerase I [Thermus aquaticus]
+Scores for complete sequence (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Model           Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------        -----------
+   1.9e-153  511.1   0.0   2.5e-153  510.7   0.0    1.2  1  DNA_pol_A        DNA polymerase family A
+    3.1e-48  163.7   0.0    8.6e-48  162.3   0.0    1.7  2  5_3_exonuc_N     5'-3' exonuclease, N-terminal resolvase-like
+    1.2e-40  138.7   0.9    2.8e-40  137.5   0.9    1.6  1  Taq-exonuc       Taq polymerase, exonuclease
+    1.4e-27   96.3   0.0    4.3e-27   94.7   0.0    1.9  1  5_3_exonuc       5'-3' exonuclease, C-terminal SAM fold
+     0.0013   19.3   0.0     0.0044   17.7   0.0    1.9  1  HHH_5            Helix-hairpin-helix domain
+  ------ inclusion threshold ------
+      0.014   15.6   0.0      0.055   13.7   0.0    2.1  1  HHH_2            Helix-hairpin-helix motif
+      0.084   13.5   0.0       0.17   12.5   0.0    1.5  1  XPG_N            XPG N-terminal domain
+       0.12   12.4   0.0       0.39   10.8   0.0    2.0  1  HHH              Helix-hairpin-helix motif
+
+
+Domain annotation for each model (and alignments):
+>> DNA_pol_A  DNA polymerase family A
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  510.7   0.0    1e-156  2.5e-153       3     376 ..     455     828 ..     453     829 .. 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 510.7 bits;  conditional E-value: 1e-156
+                     HHHHHHHHHHHHHHHHHHHHHHHSSC.-STTTCCCCHHHHTCCCCS.TSSBS.TTS.BTTTCCHHHHHTST-CHHHHHHHHHHHHHHHHHTTTTG CS
+       DNA_pol_A   3 eleelseeleeelkeleeeiyelage.fnlnSpkqlaevLfeklklpekkkt.ktg.ystdeevLeklkkehplvklileyrelsklkstyvdal 94 
+                     +l++ls e++ee+++le+e+++lag+ fnlnS++ql++vLf++l+lp + kt ktg  st+++vLe+l++ hp+v++il+yrel+klksty+d l
+  WP_157628163.1 455 YLRALSLEVAEEIARLEAEVFRLAGHpFNLNSRDQLERVLFDELGLPAIGKTeKTGkRSTSAAVLEALREAHPIVEKILQYRELTKLKSTYIDPL 549
+                     78999********************66*********************7777688899***********9************************* PP
+
+                     GGCCBTTTSEE--EEESSSSSSSS-EEESS-GGGS-TTSCCHHHHHHTBCG-TTCCEEEEEEETTHHHHHHHHHCT-HHHHHHHHTTH-HHHHHH CS
+       DNA_pol_A  95 lklinektgrihtsfnqtvtatGrlsssePNLqnipirteegreiRkafvaeeggvvllsaDysqiELRilAhlsgdekLieafkegeDihsata 189
+                     ++li+++tgr+ht+fnqt+tatGrlsss+PNLqnip+rt  g++iR+af+aee g++l+++DysqiELR+lAhlsgde+Li++f+eg+Dih++ta
+  WP_157628163.1 550 PDLIHPRTGRLHTRFNQTATATGRLSSSDPNLQNIPVRTPLGQRIRRAFIAEE-GWLLVALDYSQIELRVLAHLSGDENLIRVFQEGRDIHTETA 643
+                     ****************************************************9.7**************************************** PP
+
+                     HHHCTS-GGGHHHHHHHHHHHHHHHHHTT--HHHHHHHHTSSHHHHHHHHHHHHHHSHHHHHHHHHHHHHCCCESCCEETTCSEEEECTTT-CCH CS
+       DNA_pol_A 190 sevfgvpveevtkeqRrqaKainfgiiYGmsakgLaeqlgisekeAkeliekyferypgvkeyleetveeakekgyvetllgrrrylpeiksknk 284
+                     s +fgvp e+v++ +Rr aK+infg++YGmsa++L+++l i  +eA+++ie+yfe++p+v++++e+t+ee +++gyvetl+grrry+p+++++ k
+  WP_157628163.1 644 SWMFGVPREAVDPLMRRAAKTINFGVLYGMSAHRLSQELAIPYEEAQAFIERYFESFPKVRAWIEKTLEEGRRRGYVETLFGRRRYVPDLEARVK 738
+                     *********************************************************************************************** PP
+
+                     CCCHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHTT-SEEEEEEETTEEEEEEECCCHHHHHHHHHHHHHHHHHSSS--EEEEEEESSCC CS
+       DNA_pol_A 285 alraqaeraAvNapiQGsAaDiiklamiridealkeeklkarlllqvHDELvfevpeeeveevaelvkeamekaaalsVplkvevkvGknwg 376
+                     ++r++aer+A+N+p+QG+AaD++klam+++  +l+e    ar+llqvHDELv+e+p+e++e+va+l+ke+me    l Vpl+vev++G+ w 
+  WP_157628163.1 739 SVREAAERMAFNMPVQGTAADLMKLAMVKLFPRLEEM--GARMLLQVHDELVLEAPKERAEAVARLAKEVMEGVYPLAVPLEVEVGIGEDWL 828
+                     **********************************866..59******************************99999***************6 PP
+
+>> 5_3_exonuc_N  5'-3' exonuclease, N-terminal resolvase-like domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  162.3   0.0   3.5e-51   8.6e-48       2     158 ..      14     172 ..      13     173 .. 0.93
+   2 ?   -2.7   0.0         2     5e+03      72      98 ..     725     751 ..     701     759 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 162.3 bits;  conditional E-value: 3.5e-51
+                     EEEEEHHHHHHHHHTTST.TB-TTS-B-HHHHHHHHHHHHHHHHT--SEEEEE-----.------------------GGGTTHHHHHHHHHHHTT CS
+    5_3_exonuc_N   2 llLvDgsslifRayyalp.lttsdgeptnavygflnmllklleeekpthlavvfDakkktfRhelypeYKanReetpeelkeqlplikevlealg 95 
+                     +lLvDg++l++R ++al+ ltts+gep++avygf+++llk+l+e   ++++vvfDak+++fRhe+y+ YKa R +tpe++ +ql+like+++ lg
+  WP_157628163.1  14 VLLVDGHHLAYRTFHALKgLTTSRGEPVQAVYGFAKSLLKALKEDG-DSVIVVFDAKAPSFRHEAYEGYKARRAPTPEDFPRQLALIKELVDLLG 107
+                     89**************955************************877.69******9999************************************ PP
+
+                     --EE--TTS-HHHHHHHHHHHHHHTT..EEEE-SSTTTTTT-BTTEEEE--.--EE-HHHHHHCC CS
+    5_3_exonuc_N  96 ikvlevegyEADDvigtlakraeeeg..vvivsgDkDllQlvedrvrvldvkeelldeeevaeky 158
+                     +  lev+gyEADDv+++lak+ae+eg  v+i++ DkDl+Ql++dr++vl+ +  l++++++ ek 
+  WP_157628163.1 108 LVRLEVPGYEADDVLASLAKKAEKEGyeVRILTADKDLYQLLSDRIHVLHPEGYLITPAWLWEKH 172
+                     *********************9976567**********************544468888877775 PP
+
+  == domain 2  score: -2.7 bits;  conditional E-value: 2
+                     ------GGGTTHHHHHHHHHHHTT--E CS
+    5_3_exonuc_N  72 nReetpeelkeqlplikevlealgikv 98 
+                      R    ++l++ ++ ++e++e++ +++
+  WP_157628163.1 725 GRRRYVPDLEARVKSVREAAERMAFNM 751
+                     466777899999*******99987765 PP
+
+>> Taq-exonuc  Taq polymerase, exonuclease
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  137.5   0.9   1.1e-43   2.8e-40       2     132 .]     295     420 ..     294     420 .. 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 137.5 bits;  conditional E-value: 1.1e-43
+      Taq-exonuc   2 eeaawetpeeallGyrlsreeelaaelke.aaakdaevaraaarpatvdeaelegqrevtavaAKaLavhlsvrGvvvePGdDPlLlAYLlDpan 95 
+                     eea+w++pe+a++G++lsr+e+++a+l + aaa++++v+ra++       ++l +++e +++ AK+L+v++ ++G+ + PGdDP+LlAYLlDp+n
+  WP_157628163.1 295 EEAPWPPPEGAFVGFVLSRKEPMWADLLAlAAAREGRVHRAPEP-----YKALRDLKEARGLLAKDLSVLALREGLGLPPGDDPMLLAYLLDPSN 384
+                     79***************************9**************.....9********************************************* PP
+
+      Taq-exonuc  96 tnpalvarrylgeeWpedaatRAlatarLlraLsdrL 132
+                     t+p+ varry+ +eW+e+a +RA++++rL+ +L +rL
+  WP_157628163.1 385 TTPEGVARRYG-GEWTEEAGERAALSERLFANLWERL 420
+                     **********9.99*******************9987 PP
+
+>> 5_3_exonuc  5'-3' exonuclease, C-terminal SAM fold
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   94.7   0.0   1.7e-30   4.3e-27       2      88 ..     175     260 ..     174     267 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 94.7 bits;  conditional E-value: 1.7e-30
+      5_3_exonuc   2 tPeqvidlkaLvGDssDnipGvpgiGektAakLlkeygsleeilenldelkekklkekLeenkeqarlskkLatiktdvpleleled 88 
+                     +P+q++d+ aL+GD+sDn+pGv+giGektA kLl+e+gsle +l+nld+l+ ++++ek+ ++ ++++ls +La+++td+ple+++ +
+  WP_157628163.1 175 RPDQWADYRALTGDESDNLPGVKGIGEKTARKLLEEWGSLERLLKNLDRLR-PAIREKILAHMDDLKLSWDLAKVRTDLPLEVDFAK 260
+                     7***********************************************988.6*****************************88766 PP
+
+>> HHH_5  Helix-hairpin-helix domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   17.7   0.0   1.8e-06    0.0044       4      31 ..     193     219 ..     190     234 .. 0.85
+
+  Alignments for each domain:
+  == domain 1  score: 17.7 bits;  conditional E-value: 1.8e-06
+                     HHSSTT--HHHHHHHHHTT--SSTGCTT CS
+           HHH_5   4 LlsisGiGpktAlallsaGiksledlas 31 
+                     L +++GiG+ktA++ll++ ++sle l+ 
+  WP_157628163.1 193 LPGVKGIGEKTARKLLEE-WGSLERLLK 219
+                     5689**************.****99864 PP
+
+>> HHH_2  Helix-hairpin-helix motif
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   13.7   0.0   2.2e-05     0.055       7      31 ..     195     219 ..     193     231 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 13.7 bits;  conditional E-value: 2.2e-05
+           HHH_2   7 GIrhVGektAklLakrFksldaLee 31 
+                     G++ +GektA++L ++++sl++L +
+  WP_157628163.1 195 GVKGIGEKTARKLLEEWGSLERLLK 219
+                     8899******************976 PP
+
+>> XPG_N  XPG N-terminal domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   12.5   0.0     7e-05      0.17      25      99 ..      11      86 ..       6      88 .. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 12.5 bits;  conditional E-value: 7e-05
+                    TTEEEEEEHHHHHHHHHHHSE-CTSSE-CS.HHHHHHHHHH.HHHHHTTEEEEEEEXSSXXHHHHHHHHHHHHHHH CS
+           XPG_N 25 egkklaiDaslwlyrfliavreqlgnalentshlmglfsrl.lrlldfgikPifVFdgkapdlkkeelekrserrq 99
+                    +g++l +D+ ++ yr + a +       e  + + g+ + l + l++ g + i+VFd kap++++e+ e  ++rr+
+  WP_157628163.1 11 KGRVLLVDGHHLAYRTFHALKGLTTSRGEPVQAVYGFAKSLlKALKEDGDSVIVVFDAKAPSFRHEAYEGYKARRA 86
+                    57999**********998888555555444444556665551568999999******************9999996 PP
+
+>> HHH  Helix-hairpin-helix motif
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   10.8   0.0   0.00016      0.39      16      29 ..     196     209 ..     191     210 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 10.8 bits;  conditional E-value: 0.00016
+                     STTSSHHHHHHHHH CS
+             HHH  16 lPGVGpktAeaIls 29 
+                     ++G+G+ktA+++l+
+  WP_157628163.1 196 VKGIGEKTARKLLE 209
+                     99********9986 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query sequence(s):                         1  (832 residues searched)
+Target model(s):                       19632  (3329936 nodes)
+Passed MSV filter:                       644  (0.0328036); expected 392.6 (0.02)
+Passed bias filter:                      564  (0.0287286); expected 392.6 (0.02)
+Passed Vit filter:                        61  (0.00310717); expected 19.6 (0.001)
+Passed Fwd filter:                         9  (0.000458435); expected 0.2 (1e-05)
+Initial search space (Z):              19632  [actual number of targets]
+Domain search space  (domZ):               8  [number of targets reported over threshold]
+# CPU time: 0.19u 0.14s 00:00:00.33 Elapsed: 00:00:00.31
+# Mc/sec: 8868.77
+//
+Query:       WP_011173132.1  [L=834]
+Description: DNA polymerase I [Thermus thermophilus]
+Scores for complete sequence (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Model        Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------     -----------
+   4.7e-153  509.8   0.0   6.6e-153  509.3   0.0    1.2  1  DNA_pol_A     DNA polymerase family A
+    1.3e-50  171.5   0.0      3e-50  170.3   0.0    1.7  2  5_3_exonuc_N  5'-3' exonuclease, N-terminal resolvase-like do
+    1.1e-46  158.3   0.6    2.3e-46  157.2   0.6    1.6  1  Taq-exonuc    Taq polymerase, exonuclease
+    3.4e-29  101.4   0.0    9.7e-29  100.0   0.0    1.8  1  5_3_exonuc    5'-3' exonuclease, C-terminal SAM fold
+     0.0015   19.1   0.0      0.005   17.5   0.0    1.9  1  HHH_5         Helix-hairpin-helix domain
+  ------ inclusion threshold ------
+      0.047   13.7   0.0        1.8    8.5   0.0    2.4  2  LppA          Lipoprotein confined to pathogenic Mycobacteriu
+
+
+Domain annotation for each model (and alignments):
+>> DNA_pol_A  DNA polymerase family A
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  509.3   0.0    2e-156  6.6e-153       3     376 ..     457     830 ..     455     831 .. 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 509.3 bits;  conditional E-value: 2e-156
+                     HHHHHHHHHHHHHHHHHHHHHHHSSC.-STTTCCCCHHHHTCCCCS.TSSBS.TTS.BTTTCCHHHHHTST-CHHHHHHHHHHHHHHHHHTTTTG CS
+       DNA_pol_A   3 eleelseeleeelkeleeeiyelage.fnlnSpkqlaevLfeklklpekkkt.ktg.ystdeevLeklkkehplvklileyrelsklkstyvdal 94 
+                     +l++ls el+ee+++leee+++lag+ fnlnS++ql++vLf++l+lp   kt ktg  st+++vLe+l++ hp+v++il++rel+klk+tyvd l
+  WP_011173132.1 457 YLQALSLELAEEIRRLEEEVFRLAGHpFNLNSRDQLERVLFDELRLPALGKTqKTGkRSTSAAVLEALREAHPIVEKILQHRELTKLKNTYVDPL 551
+                     7999*********************66*********************6666588899***********9************************* PP
+
+                     GGCCBTTTSEE--EEESSSSSSSS-EEESS-GGGS-TTSCCHHHHHHTBCG-TTCCEEEEEEETTHHHHHHHHHCT-HHHHHHHHTTH-HHHHHH CS
+       DNA_pol_A  95 lklinektgrihtsfnqtvtatGrlsssePNLqnipirteegreiRkafvaeeggvvllsaDysqiELRilAhlsgdekLieafkegeDihsata 189
+                     ++l++++tgr+ht+fnqt+tatGrlsss+PNLqnip+rt  g++iR+afvae  g+ l+++DysqiELR+lAhlsgde+Li++f+eg+Dih++ta
+  WP_011173132.1 552 PSLVHPRTGRLHTRFNQTATATGRLSSSDPNLQNIPVRTPLGQRIRRAFVAEA-GWALVALDYSQIELRVLAHLSGDENLIRVFQEGKDIHTQTA 645
+                     ****************************************************9.7**************************************** PP
+
+                     HHHCTS-GGGHHHHHHHHHHHHHHHHHTT--HHHHHHHHTSSHHHHHHHHHHHHHHSHHHHHHHHHHHHHCCCESCCEETTCSEEEECTTT-CCH CS
+       DNA_pol_A 190 sevfgvpveevtkeqRrqaKainfgiiYGmsakgLaeqlgisekeAkeliekyferypgvkeyleetveeakekgyvetllgrrrylpeiksknk 284
+                     s +fgvp+e+v++ +Rr aK++nfg++YGmsa++L+++l i  +eA ++ie+yf+++p+v++++e+t+ee +++gyvetl+grrry+p+++++ k
+  WP_011173132.1 646 SWMFGVPPEAVDPLMRRAAKTVNFGVLYGMSAHRLSQELAIPYEEAVAFIERYFQSFPKVRAWIEKTLEEGRKRGYVETLFGRRRYVPDLNARVK 740
+                     *********************************************************************************************** PP
+
+                     CCCHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHTT-SEEEEEEETTEEEEEEECCCHHHHHHHHHHHHHHHHHSSS--EEEEEEESSCC CS
+       DNA_pol_A 285 alraqaeraAvNapiQGsAaDiiklamiridealkeeklkarlllqvHDELvfevpeeeveevaelvkeamekaaalsVplkvevkvGknwg 376
+                     ++r++aer+A+N+p+QG+AaD++klam+++  +l+e +  ar+llqvHDEL++e+p+ ++eeva+l+keameka  l Vpl+vev++G+ w 
+  WP_011173132.1 741 SVREAAERMAFNMPVQGTAADLMKLAMVKLFPRLREMG--ARMLLQVHDELLLEAPQARAEEVAALAKEAMEKAYPLAVPLEVEVGIGEDWL 830
+                     **********************************9775..9******************************99999***************6 PP
+
+>> 5_3_exonuc_N  5'-3' exonuclease, N-terminal resolvase-like domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  170.3   0.0   9.3e-54     3e-50       2     159 .]      14     174 ..      13     174 .. 0.95
+   2 ?   -3.2   0.0       2.2   7.2e+03      73      98 ..     728     753 ..     713     761 .. 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 170.3 bits;  conditional E-value: 9.3e-54
+                     EEEEEHHHHHHHHHTTST.TB-TTS-B-HHHHHHHHHHHHHHHHT--SEEEEE-----.------------------GGGTTHHHHHHHHHHHTT CS
+    5_3_exonuc_N   2 llLvDgsslifRayyalp.lttsdgeptnavygflnmllklleeekpthlavvfDakkktfRhelypeYKanReetpeelkeqlplikevlealg 95 
+                     +lLvDg++l++R ++al+ ltts+gep++avygf+++llk+l+e   ++++vvfDak+++fRhe+y++YKa R +tpe++ +ql+like+++ lg
+  WP_011173132.1  14 VLLVDGHHLAYRTFFALKgLTTSRGEPVQAVYGFAKSLLKALKEDGYKSVFVVFDAKAPSFRHEAYEAYKAGRAPTPEDFPRQLALIKELVDLLG 108
+                     89**************955***************************999******9999************************************ PP
+
+                     --EE--TTS-HHHHHHHHHHHHHHTT..EEEE-SSTTTTTT-BTTEEEE--.--EE-HHHHHHCCS CS
+    5_3_exonuc_N  96 ikvlevegyEADDvigtlakraeeeg..vvivsgDkDllQlvedrvrvldvkeelldeeevaekyg 159
+                     ++ lev+gyEADDv++tlak+ae+eg  v+i++ D+Dl+Qlv+drv vl+ + +l+++e++ ekyg
+  WP_011173132.1 109 FTRLEVPGYEADDVLATLAKKAEKEGyeVRILTADRDLYQLVSDRVAVLHPEGHLITPEWLWEKYG 174
+                     *********************9976567**********************665579*******997 PP
+
+  == domain 2  score: -3.2 bits;  conditional E-value: 2.2
+                     -----GGGTTHHHHHHHHHHHTT--E CS
+    5_3_exonuc_N  73 Reetpeelkeqlplikevlealgikv 98 
+                     R    ++l++ ++ ++e++e++ +++
+  WP_011173132.1 728 RRRYVPDLNARVKSVREAAERMAFNM 753
+                     667778999999999*9999987765 PP
+
+>> Taq-exonuc  Taq polymerase, exonuclease
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  157.2   0.6   6.9e-50   2.3e-46       2     132 .]     297     422 ..     296     422 .. 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 157.2 bits;  conditional E-value: 6.9e-50
+      Taq-exonuc   2 eeaawetpeeallGyrlsreeelaaelke.aaakdaevaraaarpatvdeaelegqrevtavaAKaLavhlsvrGvvvePGdDPlLlAYLlDpan 95 
+                     eea+w++pe+a++G++lsr+e+++aelk+ aa++d++v+ra++      +a l +++ev+++ AK+Lav++ ++G+++ PGdDP+LlAYLlDp+n
+  WP_011173132.1 297 EEAPWPPPEGAFVGFVLSRPEPMWAELKAlAACRDGRVHRAEDP-----LAGLGDLEEVRGLLAKDLAVLALREGLDLAPGDDPMLLAYLLDPSN 386
+                     79******************************************.....********************************************** PP
+
+      Taq-exonuc  96 tnpalvarrylgeeWpedaatRAlatarLlraLsdrL 132
+                     t+p+ varry+ +eW+edaa+RAl+++rL+r+L +rL
+  WP_011173132.1 387 TTPEGVARRYG-GEWTEDAAHRALLSERLHRNLLKRL 422
+                     **********9.99*******************9997 PP
+
+>> 5_3_exonuc  5'-3' exonuclease, C-terminal SAM fold
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  100.0   0.0     3e-32   9.7e-29       2      88 ..     176     262 ..     175     269 .. 0.95
+
+  Alignments for each domain:
+  == domain 1  score: 100.0 bits;  conditional E-value: 3e-32
+      5_3_exonuc   2 tPeqvidlkaLvGDssDnipGvpgiGektAakLlkeygsleeilenldelkekklkekLeenkeqarlskkLatiktdvpleleled 88 
+                     +Peq++d+ aLvGD+sDn+pGv+giGektA kLlke+gsle++l+nld++k ++++ek++++ e++rls +L +++ d+ple++l +
+  WP_011173132.1 176 RPEQWVDFRALVGDPSDNLPGVKGIGEKTALKLLKEWGSLESLLKNLDRVKPENVREKIKAHLEDLRLSLELSRVRADLPLEVDLAQ 262
+                     7*********************************************************************************99876 PP
+
+>> HHH_5  Helix-hairpin-helix domain
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   17.5   0.0   1.5e-06     0.005       4      31 ..     194     220 ..     191     230 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 17.5 bits;  conditional E-value: 1.5e-06
+                     HHSSTT--HHHHHHHHHTT--SSTGCTT CS
+           HHH_5   4 LlsisGiGpktAlallsaGiksledlas 31 
+                     L +++GiG+ktAl+ll++ ++sle l+ 
+  WP_011173132.1 194 LPGVKGIGEKTALKLLKE-WGSLESLLK 220
+                     5689**************.*****9864 PP
+
+>> LppA  Lipoprotein confined to pathogenic Mycobacterium
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    8.5   0.0   0.00056       1.8      85     142 ..      86     146 ..      74     154 .. 0.83
+   2 ?    2.3   0.0     0.048   1.6e+02      10      35 ..     331     356 ..     326     364 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 8.5 bits;  conditional E-value: 0.00056
+                     S---HHHHHHHHHHHHHHHHTTT--EEE-S-BSSS-EEEEEEET....TEEEEEEESSSEE CS
+            LppA  85 gpipdddWpqaleiVrelAaqygatelevfkDepgdhdvrfyspe...Ggeiklgtakaav 142
+                      +++++d+p+ l+ ++el+  +g+t+lev   e++d  ++++ ++   G+e++++ta++ +
+  WP_011173132.1  86 RAPTPEDFPRQLALIKELVDLLGFTRLEVPGYEADDVLATLAKKAekeGYEVRILTADRDL 146
+                     5788999*****************************999997543334****999998765 PP
+
+  == domain 2  score: 2.3 bits;  conditional E-value: 0.048
+                     HHHHHHHHHHHGGG--HHHHHHHHHH CS
+            LppA  10 keevaeaeeelrqkpslEeaeeqlea 35 
+                     +++v +ae+ l ++++lEe++  l++
+  WP_011173132.1 331 DGRVHRAEDPLAGLGDLEEVRGLLAK 356
+                     6899***************9987776 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query sequence(s):                         1  (834 residues searched)
+Target model(s):                       19632  (3329936 nodes)
+Passed MSV filter:                       715  (0.0364201); expected 392.6 (0.02)
+Passed bias filter:                      617  (0.0314283); expected 392.6 (0.02)
+Passed Vit filter:                        55  (0.00280155); expected 19.6 (0.001)
+Passed Fwd filter:                         6  (0.000305623); expected 0.2 (1e-05)
+Initial search space (Z):              19632  [actual number of targets]
+Domain search space  (domZ):               6  [number of targets reported over threshold]
+# CPU time: 0.18u 0.10s 00:00:00.28 Elapsed: 00:00:00.16
+# Mc/sec: 17050.13
+//
+[ok]

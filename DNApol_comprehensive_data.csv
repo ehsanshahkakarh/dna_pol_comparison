@@ -1,0 +1,42 @@
+Characteristic,Ecoli_PolA,Ecoli_PolB,Taq,Tth,KOD1,Pfu
+Family,A,B,A,A,B,B
+Origin,Escherichia coli,Escherichia coli,Thermus aquaticus,Thermus thermophilus,Thermococcus kodakarensis,Pyrococcus furiosus
+Organism_Type,Mesophile,Mesophile,Thermophile,Thermophile,Hyperthermophile,Hyperthermophile
+Optimal_Temp_C,37,37,68-80,70-74,72-75,72-80
+Extension_Rate_kbp_min,0.4-1.0,n.a.,1.0-4.8,1.5-2.0,6.0-7.8,0.5-1.5
+Error_Rate,n.a.,n.a.,1.8e-4 to 8.0e-6,n.p.,2.6e-6,2.2e-6 to 0.7e-6
+5_to_3_Exonuclease,Yes,No,Yes,Yes,No,No
+3_to_5_Exonuclease,Yes,Yes,No,No,Yes,Yes
+Overhang,Mixed,Blunt,3A,3A,Blunt,Blunt
+Half_Life,n.a.,n.a.,97C/10min 95C/40min,95C/20min,95C/12h 100C/3h,95% after 1h at 95C
+Notes,Klenow fragment used in lab,DNA Pol II,Model PCR enzyme - no proofreading,Alternative to Taq,Extremely fast - strong thermo enzyme,Gold-standard high-fidelity
+Protein_Length_aa,928,783,832,834,775,775
+CDS_Length_bp,2787,2352,2499,2505,2328,2328
+GC_percent,51.96,55.36,67.67,67.98,51.8,39.3
+Aliphatic_Index,95.3,82.22,98.55,98.99,85.38,94.58
+Charged_Fraction,0.2759,0.2759,0.3281,0.3141,0.3471,0.3445
+Pos_Charged_Fraction,0.1347,0.1469,0.1659,0.1619,0.1819,0.1819
+Neg_Charged_Fraction,0.1412,0.129,0.1623,0.1523,0.1652,0.1626
+Polar_Fraction,0.2144,0.2363,0.1514,0.1571,0.2,0.1897
+Hydrophobic_Fraction,0.4537,0.4266,0.4736,0.4772,0.3961,0.4103
+Aromatic_Fraction,0.0679,0.1073,0.0769,0.0743,0.1148,0.1084
+Small_Fraction,0.3179,0.2937,0.3017,0.3058,0.2529,0.24
+V_pct,6.14,5.62,6.25,7.07,8.13,6.71
+I_pct,5.71,4.73,3.0,2.04,6.84,9.16
+L_pct,11.42,10.34,14.9,15.35,7.35,8.65
+A_pct,10.67,7.15,10.58,10.67,6.45,5.68
+VILA_total_pct,33.94,27.84,34.74,35.13,28.77,30.19
+K_pct,6.36,3.83,4.93,5.16,9.81,10.58
+R_pct,4.85,8.05,9.38,8.51,7.1,5.81
+E_pct,8.62,7.54,11.18,10.43,10.58,11.35
+D_pct,5.5,5.36,5.05,4.8,5.94,4.9
+KRED_total_pct,25.32,24.78,30.53,28.9,33.42,32.65
+F_pct,2.59,4.47,3.25,3.48,3.87,3.48
+Y_pct,3.45,4.21,2.76,2.52,6.06,5.94
+W_pct,0.75,2.04,1.68,1.44,1.55,1.42
+FYW_total_pct,6.79,10.73,7.69,7.43,11.48,10.84
+P_pct,5.39,6.0,5.77,5.88,4.13,4.65
+G_pct,6.14,7.28,6.37,6.47,6.58,6.45
+C_pct,0.22,0.89,0.0,0.12,0.65,0.52
+Arg_Lys_Ratio,0.43,0.68,0.66,0.62,0.42,0.35
+

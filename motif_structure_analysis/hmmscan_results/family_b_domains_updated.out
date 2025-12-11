@@ -1,0 +1,52 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+DNA_pol_B            PF00136.24   459 NP_414602.1          -            783   4.8e-44  150.9   0.0   1   1   8.6e-47   4.2e-43  147.8   0.0    22   414   380   738   365   765 0.82 DNA polymerase family B
+DNA_pol_B_exo1       PF03104.22   337 NP_414602.1          -            783     4e-14   52.6   0.0   1   2   1.5e-08   7.1e-05   22.2   0.0    65   173    74   164    63   168 0.79 DNA polymerase family B, exonuclease domain
+DNA_pol_B_exo1       PF03104.22   337 NP_414602.1          -            783     4e-14   52.6   0.0   2   2   2.4e-10   1.2e-06   28.1   0.0   237   337   200   296   185   296 0.73 DNA polymerase family B, exonuclease domain
+DNA_pol_B_2          PF03175.16   469 NP_414602.1          -            783   5.6e-05   22.3   0.0   1   2    0.0039        19    4.1   0.1   215   245   401   430   397   438 0.89 DNA polymerase type B, organellar and viral
+DNA_pol_B_2          PF03175.16   469 NP_414602.1          -            783   5.6e-05   22.3   0.0   2   2     1e-06    0.0051   15.9   0.0   341   387   459   505   455   509 0.92 DNA polymerase type B, organellar and viral
+RNase_H_2            PF13482.9    166 NP_414602.1          -            783      0.07   13.2   0.0   1   1    0.0001       0.5   10.4   0.0    14   118   175   304   153   347 0.61 RNase_H superfamily
+PI-TkoII_IV          PF18714.4    150 WP_011248956.1       -           1671   8.5e-90  298.3   4.1   1   1   1.4e-92   2.4e-89  296.8   4.1     1   150   975  1123   975  1123 0.99 DNA polymerase II intein Domain IV
+DNA_pol_B            PF00136.24   459 WP_011248956.1       -           1671   1.1e-71  242.1   0.2   1   3   2.4e-06    0.0044   15.9   0.0    14    66   352   405   344   407 0.79 DNA polymerase family B
+DNA_pol_B            PF00136.24   459 WP_011248956.1       -           1671   1.1e-71  242.1   0.2   2   3   2.9e-22   5.2e-19   68.4   0.0    63   166   762   853   684   854 0.79 DNA polymerase family B
+DNA_pol_B            PF00136.24   459 WP_011248956.1       -           1671   1.1e-71  242.1   0.2   3   3   4.1e-48   7.3e-45  153.7   0.3   164   457  1388  1643  1384  1645 0.95 DNA polymerase family B
+Intein_splicing      PF14890.9    155 WP_011248956.1       -           1671   4.6e-56  189.0   0.0   1   3   3.8e-11   6.9e-08   32.6   0.0    37   155   435   766   410   766 0.77 Intein splicing domain
+Intein_splicing      PF14890.9    155 WP_011248956.1       -           1671   4.6e-56  189.0   0.0   2   3   4.3e-48   7.8e-45  152.6   0.2     2   155   861  1388   860  1388 0.99 Intein splicing domain
+Intein_splicing      PF14890.9    155 WP_011248956.1       -           1671   4.6e-56  189.0   0.0   3   3         3   5.3e+03   -2.8   0.0     9    29  1419  1439  1408  1464 0.66 Intein splicing domain
+DNA_pol_B_exo1       PF03104.22   337 WP_011248956.1       -           1671   2.7e-49  168.3   0.5   1   2   2.9e-17   5.2e-14   52.3   0.2     3   118    22   129    20   131 0.87 DNA polymerase family B, exonuclease domain
+DNA_pol_B_exo1       PF03104.22   337 WP_011248956.1       -           1671   2.7e-49  168.3   0.5   2   2   2.2e-36     4e-33  115.1   0.0   154   337   130   278   126   278 0.91 DNA polymerase family B, exonuclease domain
+LAGLIDADG_3          PF14528.9     83 WP_011248956.1       -           1671   4.6e-26   91.0   5.8   1   4    0.0028         5    7.6   0.2    26    75   554   604   518   612 0.73 LAGLIDADG-like domain
+LAGLIDADG_3          PF14528.9     83 WP_011248956.1       -           1671   4.6e-26   91.0   5.8   2   4   3.8e-10   6.7e-07   29.6   0.1     6    83   623   702   621   702 0.90 LAGLIDADG-like domain
+LAGLIDADG_3          PF14528.9     83 WP_011248956.1       -           1671   4.6e-26   91.0   5.8   3   4   5.3e-08   9.5e-05   22.7   0.0     3    56  1128  1183  1126  1212 0.78 LAGLIDADG-like domain
+LAGLIDADG_3          PF14528.9     83 WP_011248956.1       -           1671   4.6e-26   91.0   5.8   4   4   2.7e-10   4.8e-07   30.1   0.0     2    65  1222  1277  1221  1294 0.84 LAGLIDADG-like domain
+DNA_pol_B_exo2       PF10108.12   211 WP_011248956.1       -           1671   6.5e-08   32.6   0.0   1   1   7.8e-11   1.4e-07   31.5   0.0    32   178   182   333   156   343 0.78 Predicted 3'-5' exonuclease related to the exonuclease domain of PolB
+RNase_H_2            PF13482.9    166 WP_011248956.1       -           1671   2.1e-07   31.2   0.1   1   2     5e-10   8.9e-07   29.1   0.1     2   157   139   318   138   326 0.71 RNase_H superfamily
+RNase_H_2            PF13482.9    166 WP_011248956.1       -           1671   2.1e-07   31.2   0.1   2   2       4.8   8.6e+03   -3.4   0.0   102   126  1417  1441  1411  1443 0.77 RNase_H superfamily
+Vint                 PF14623.9    167 WP_011248956.1       -           1671    0.0012   18.8   0.0   1   1   2.4e-06    0.0044   17.0   0.0     2    64   407   470   406   480 0.90 Hint-domain
+LAGLIDADG_WhiA       PF14527.9     93 WP_011248956.1       -           1671    0.0025   18.0   2.7   1   4     0.086   1.5e+02    2.7   0.1    48    69    52    73    19    77 0.77 WhiA LAGLIDADG-like domain
+LAGLIDADG_WhiA       PF14527.9     93 WP_011248956.1       -           1671    0.0025   18.0   2.7   2   4     0.077   1.4e+02    2.8   0.1    21    65   554   601   548   619 0.82 WhiA LAGLIDADG-like domain
+LAGLIDADG_WhiA       PF14527.9     93 WP_011248956.1       -           1671    0.0025   18.0   2.7   3   4      0.37   6.6e+02    0.6   0.0     3    21   622   640   620   676 0.68 WhiA LAGLIDADG-like domain
+LAGLIDADG_WhiA       PF14527.9     93 WP_011248956.1       -           1671    0.0025   18.0   2.7   4   4    0.0045       8.1    6.8   0.0     3    63  1225  1283  1223  1289 0.87 WhiA LAGLIDADG-like domain
+Hint                 PF01079.23   214 WP_011248956.1       -           1671     0.011   15.3   0.0   1   2   0.00016      0.28   10.8   0.0    12    46   406   440   401   445 0.91 Hint module
+Hint                 PF01079.23   214 WP_011248956.1       -           1671     0.011   15.3   0.0   2   2     0.098   1.7e+02    1.6   0.0    66    95   929   958   916   985 0.77 Hint module
+LAGLIDADG_2          PF03161.16   169 WP_011248956.1       -           1671     0.042   13.9   0.1   1   1     8e-05      0.14   12.2   0.1     4   147   524   667   522   696 0.80 LAGLIDADG DNA endonuclease family
+DNA_pol_B            PF00136.24   459 WP_011011325.1       -            775   1.7e-78  264.5   0.0   1   1   9.3e-82   2.6e-78  263.9   0.0    14   457   352   747   344   749 0.93 DNA polymerase family B
+DNA_pol_B_exo1       PF03104.22   337 WP_011011325.1       -            775   1.4e-56  192.2   1.3   1   2   1.9e-18   5.3e-15   55.5   0.1     2   118    21   129    20   131 0.91 DNA polymerase family B, exonuclease domain
+DNA_pol_B_exo1       PF03104.22   337 WP_011011325.1       -            775   1.4e-56  192.2   1.3   2   2   5.8e-43   1.6e-39  136.1   0.1   154   337   130   278   127   278 0.93 DNA polymerase family B, exonuclease domain
+DNA_pol_B_exo2       PF10108.12   211 WP_011011325.1       -            775   8.6e-12   45.3   0.0   1   1   5.6e-15   1.6e-11   44.4   0.0    11   167   157   322   154   337 0.82 Predicted 3'-5' exonuclease related to the exonuclease domain of PolB
+RNase_H_2            PF13482.9    166 WP_011011325.1       -            775   6.4e-11   42.6   0.1   1   1   7.4e-14   2.1e-10   40.9   0.1     2   161   139   322   138   326 0.77 RNase_H superfamily
+DNA_pol_B_2          PF03175.16   469 WP_011011325.1       -            775     3e-05   23.2   0.2   1   2   4.3e-08   0.00012   21.2   0.0   187   244   359   415   249   423 0.71 DNA polymerase type B, organellar and viral
+DNA_pol_B_2          PF03175.16   469 WP_011011325.1       -            775     3e-05   23.2   0.2   2   2      0.35   9.9e+02   -1.6   0.1   372   386   485   499   463   504 0.74 DNA polymerase type B, organellar and viral
+LamB_YcsF            PF03746.19   239 WP_011011325.1       -            775    0.0093   15.8   0.0   1   1   6.9e-06     0.019   14.7   0.0   175   238   590   651   578   652 0.84 LamB/YcsF family
+PurS                 PF02700.17    77 WP_011011325.1       -            775     0.064   13.6   0.2   1   1   6.6e-05      0.18   12.1   0.2    10    67   595   653   589   657 0.89 Phosphoribosylformylglycinamidine (FGAM) synthase
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      ../DNA_POL/combined_seqs/family_b_polymerase.faa
+# Target file:     Pfam-A.hmm
+# Option settings: hmmscan --domtblout ../DNA_POL/hmmscan_results/family_b_domains_updated.out --cpu 8 Pfam-A.hmm ../DNA_POL/combined_seqs/family_b_polymerase.faa 
+# Current dir:     /Users/ehsankakarh/PROJA/Pfam
+# Date:            Wed Dec 10 19:19:33 2025
+# [ok]
